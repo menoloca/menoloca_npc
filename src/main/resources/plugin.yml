@@ -1,0 +1,12 @@
+name: CatsArmy
+version: 1.0.0
+main: ru.catsarmy.CatsArmy
+api-version: '1.21'
+softdepend: [VexBot]
+commands:
+  cats:
+    description: Manage your CATS VexBot army
+    usage: /cats [loot|kit|lor]
+permissions:
+  catsarmy.use:
+    default: true
